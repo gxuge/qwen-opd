@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local env
+.env
+
+# Training artifacts
+model/
+output/
+outputs/
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+
+# Data
+data/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
